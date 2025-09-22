@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-around;
+            background-color: #f0f0f0;
+            padding: 10px;
+        }
+        .navbar div {
+            cursor: pointer;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .box {
+            border: 1px solid #000;
+            padding: 10px;
+            margin: 10px;
+            flex: 1;
+            min-width: 200px;
+            box-sizing: border-box;
+        }
+        .message-box {
+            flex-basis: 100%;
+        }
+        .tiffany-blue {
+            color: #0abab5;
+            font-weight: bold;
+            font-family: "SimSun";
+        }
+        .rolex-green {
+            color: #00a859;
+            font-family: "FangSong";
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div>信息</div>
+        <div>兴趣爱好</div>
+        <div>经历</div>
+        <div>联系方式</div>
+    </div>
+
+    <div class="container">
+        <div class="box">
+            <h3>毕业院校</h3>
+            <p>专业</p>
+        </div>
+        <div class="box">
+            <h3>兴趣爱好</h3>
+            <p>兴趣爱好内容</p>
+        </div>
+        <div class="box message-box">
+            <h3>Message</h3>
+        </div>
+        <div class="box">
+            <h3>我的经历</h3>
+            <p>经历内容</p>
+        </div>
+        <div class="box">
+            <h3>Contact me</h3>
+            <p>Email: <input type="email"></p>
+            <p>手机号: <input type="text"></p>
+            <p>留言: <textarea></textarea></p>
+            <p class="rolex-green">这是劳力士绿色的仿宋体文字。</p>
+            <p class="tiffany-blue">这是提夫尼蓝色的宋体加粗文字。</p>
+        </div>
+    </div>
+</body>
+</html>
